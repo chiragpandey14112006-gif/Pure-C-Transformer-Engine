@@ -1,7 +1,6 @@
 # Pure-C-Transformer-Engine
 
 
-# nanollm.c
 
 [![Language](https://img.shields.io/badge/Language-C11-A8B9CC?style=flat-square&logo=c&logoColor=black)](#build--run)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Zero%20(libc%20%2B%20libm)-2ea44f?style=flat-square)](#)
